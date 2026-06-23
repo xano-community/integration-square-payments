@@ -65,7 +65,7 @@ function.run "square_create_payment" {
 
 ### `square_create_payment`
 
-Charges a payment source (card nonce or customer card on file) for a specified amount and currency. Requires a unique idempotency key to prevent duplicate charges. Returns the payment object with status, receipt URL, and transaction details.
+Charges a payment source (card nonce, customer card on file, or ACH token) for a specified amount and currency. Requires a unique idempotency key to prevent duplicate charges. Returns the payment object with status, receipt URL, and transaction details.
 
 ### `square_create_customer`
 
